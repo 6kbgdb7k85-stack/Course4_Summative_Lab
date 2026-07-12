@@ -1,0 +1,9 @@
+/*center align text*/
+.center-text {
+  text-align: center !important;
+}
+
+/*add spacing between sections*/
+.margin-bottom {
+  margin-bottom: 1rem;
+}
